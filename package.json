@@ -1,0 +1,13 @@
+{
+  "name": "tron-game",
+  "version": "1.0.0",
+  "description": "Classic Tron light cycle game in the terminal",
+  "main": "tron.js",
+  "scripts": {
+    "start": "node tron.js"
+  },
+  "keywords": ["game", "tron", "terminal"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {}
+}
